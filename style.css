@@ -1,0 +1,85 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nền toàn trang có họa tiết */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+
+    /* Màu nền + họa tiết lặp */
+    background-color: #fff5e6;
+    background-image:
+        radial-gradient(circle at 20% 20%, rgba(242,201,76,0.25) 2px, transparent 3px),
+        radial-gradient(circle at 80% 80%, rgba(183,28,28,0.18) 2px, transparent 3px);
+    background-size: 60px 60px;
+}
+
+/* Header */
+header {
+    background-color: #b71c1c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Nội dung chính */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Mỗi section */
+section {
+    background-color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 28px;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 6px solid #f2c94c;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề section */
+section h2 {
+    color: #b71c1c;
+    margin-bottom: 12px;
+}
+
+/* Ảnh */
+section img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* Đoạn văn */
+section p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* Footer */
+footer {
+    background-color: #f2c94c;
+    text-align: center;
+    padding: 14px;
+    font-size: 14px;
+    margin-top: 40px;
+}
